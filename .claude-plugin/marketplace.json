@@ -1,0 +1,16 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "xo-builders",
+  "description": "Claude Code plugins for XO (app.xo.builders).",
+  "owner": {
+    "name": "XO Labs"
+  },
+  "plugins": [
+    {
+      "name": "xo",
+      "description": "Create, deploy and run apps on XO Launchpad (app.xo.builders) from Claude Code.",
+      "source": "./plugins/xo",
+      "category": "deployment"
+    }
+  ]
+}

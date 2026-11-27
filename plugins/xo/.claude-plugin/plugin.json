@@ -1,0 +1,19 @@
+{
+  "name": "xo",
+  "version": "0.1.0",
+  "description": "Create, deploy and run apps on XO Launchpad (app.xo.builders): ship a project folder as an app, create apps from XO templates, and manage logs, env, domains and releases.",
+  "author": {
+    "name": "XO Labs"
+  },
+  "homepage": "https://app.xo.builders",
+  "repository": "https://github.com/quirq-ai/xo-claude-plugin",
+  "license": "MIT",
+  "keywords": [
+    "xo",
+    "launchpad",
+    "deploy",
+    "hosting",
+    "docker",
+    "apps"
+  ]
+}
